@@ -3,7 +3,7 @@ java = "25"
 slf4j = "2.0.20"
 wisecodersCommonGradle = "38.0.0"
 wisecodersCommonLib = "83.0.0"
-wisecodersCommonJdbc = "22.0.0"
+wisecodersCommonJdbc = "23.0.0"
 
 
 [libraries]
